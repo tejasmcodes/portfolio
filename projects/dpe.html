@@ -10,6 +10,8 @@
 <title>Document Processing Engine — Tejas M.</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/architecture.css">
 <script defer src="../assets/site.js">
 </script>
 </head>
@@ -22,7 +24,6 @@
 <nav class="nav" aria-label="Main navigation">
 <a href="../index.html#work">Work</a>
 <a href="../index.html#lab">Lab</a>
-<a href="../index.html#writing">Writing</a>
 <a href="../index.html#about">About</a>
 <a class="resume" href="../resume.pdf" target="_blank" rel="noopener noreferrer">Résumé ↗</a>
 </nav>
@@ -38,17 +39,21 @@
 <p>Receipts, invoices and other documents often contain useful information trapped in inconsistent layouts and file formats. Manual extraction is slow and difficult to scale.</p>
 <h2>Design direction</h2>
 <p>DPE is intended to separate ingestion, preprocessing, extraction, normalization and output so components can be changed independently. The design prioritizes testability and the ability to support different document types.</p>
-<div class="diagram" role="img" aria-label="Document → Preprocess → Extract → Normalize → Output">
-<span class="node">Document</span>
-<span class="connector" aria-hidden="true">→</span>
-<span class="node">Preprocess</span>
-<span class="connector" aria-hidden="true">→</span>
-<span class="node">Extract</span>
-<span class="connector" aria-hidden="true">→</span>
-<span class="node">Normalize</span>
-<span class="connector" aria-hidden="true">→</span>
-<span class="node">Output</span>
-</div>
+<figure class="architecture">
+<svg viewBox="0 0 720 160" role="img" aria-labelledby="dpe-diagram-title dpe-diagram-desc">
+<title id="dpe-diagram-title">Document Processing Engine pipeline</title>
+<desc id="dpe-diagram-desc">A document moves through ingestion, preprocessing, extraction and normalization before becoming structured output.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#20211e"/></marker></defs>
+<rect class="node" x="18" y="48" width="110" height="48"/><text class="label" x="73" y="77" text-anchor="middle">Document</text>
+<rect class="node-soft" x="160" y="48" width="110" height="48"/><text class="label" x="215" y="77" text-anchor="middle">Ingest</text>
+<rect class="node-soft" x="302" y="48" width="110" height="48"/><text class="label" x="357" y="77" text-anchor="middle">Preprocess</text>
+<rect class="node-soft" x="444" y="48" width="110" height="48"/><text class="label" x="499" y="77" text-anchor="middle">Extract</text>
+<rect class="node-soft" x="586" y="48" width="116" height="48"/><text class="label" x="644" y="69" text-anchor="middle">Normalize</text><text class="label-small" x="644" y="84" text-anchor="middle">→ structured output</text>
+<path class="flow" d="M128 72H160"/><path class="flow" d="M270 72H302"/><path class="flow" d="M412 72H444"/><path class="flow" d="M554 72H586"/>
+<text class="label-small" x="18" y="126">Each stage has a separate contract so implementations can change independently.</text>
+</svg>
+<figcaption>Design direction only: the processing pipeline is under development.</figcaption>
+</figure>
 <h2>Current implementation</h2>
 <ul>
 <li>Python package under <code>src/dpe</code> with a typed package marker.</li>
@@ -67,6 +72,7 @@
 <div>
 <a href="https://github.com/tejasmcodes" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
 <a href="https://linkedin.com/in/tejasmcodes" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<a href="https://x.com/tejasmcodes" target="_blank" rel="noopener noreferrer">X ↗</a>
 <a href="mailto:tejasmcodes@gmail.com">Email ↗</a>
 </div>
 </footer>
