@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An extensible Python engine for processing unstructured documents into structured information.">
+<meta name="theme-color" content="#faf9f6">
+<meta property="og:title" content="Document Processing Engine — Tejas M.">
+<meta property="og:description" content="An extensible Python engine for processing unstructured documents into structured information.">
+<title>Document Processing Engine — Tejas M.</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/site.js">
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="header">
+<a class="brand" href="../index.html" aria-label="Tejas M, home">tejas<span>.</span>
+</a>
+<nav class="nav" aria-label="Main navigation">
+<a href="../index.html#work">Work</a>
+<a href="../index.html#lab">Lab</a>
+<a href="../index.html#writing">Writing</a>
+<a href="../index.html#about">About</a>
+<a class="resume" href="../resume.html">Résumé ↗</a>
+</nav>
+</header>
+<main id="main">
+<article class="detail">
+<a class="back" href="../index.html#work">← Back to work</a>
+<div class="kicker">Project / 01 · In development</div>
+<h1>Document Processing Engine</h1>
+<p class="lead">An extensible Python engine for processing unstructured documents into structured information.</p>
+<div class="info">Current status: project foundation and package setup are complete; the processing pipeline is under development.</div>
+<h2>The problem</h2>
+<p>Receipts, invoices and other documents often contain useful information trapped in inconsistent layouts and file formats. Manual extraction is slow and difficult to scale.</p>
+<h2>Design direction</h2>
+<p>DPE is intended to separate ingestion, preprocessing, extraction, normalization and output so components can be changed independently. The design prioritizes testability and the ability to support different document types.</p>
+<div class="diagram" role="img" aria-label="Document → Preprocess → Extract → Normalize → Output">
+<span class="node">Document</span>
+<span class="connector" aria-hidden="true">→</span>
+<span class="node">Preprocess</span>
+<span class="connector" aria-hidden="true">→</span>
+<span class="node">Extract</span>
+<span class="connector" aria-hidden="true">→</span>
+<span class="node">Normalize</span>
+<span class="connector" aria-hidden="true">→</span>
+<span class="node">Output</span>
+</div>
+<h2>Current implementation</h2>
+<ul>
+<li>Python package under <code>src/dpe</code> with a typed package marker.</li>
+<li>Dependency and environment management using <code>uv</code>.</li>
+<li>Package import verified in the development environment.</li>
+</ul>
+<h2>Next steps</h2>
+<p>Implement initial document interfaces, define extraction results, introduce test fixtures and evaluate extraction quality on representative inputs.</p>
+<div class="divider">
+</div>
+<a class="text-link" href="https://github.com/tejasmcodes/document-processing-engine" target="_blank" rel="noopener noreferrer">View source on GitHub ↗</a>
+</article>
+</main>
+<footer class="footer">
+<span>© 2026 Tejas M.</span>
+<div>
+<a href="https://github.com/tejasmcodes" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<a href="https://linkedin.com/in/tejasmcodes" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<a href="mailto:tejasmcodes@gmail.com">Email ↗</a>
+</div>
+</footer>
+</div>
+</body>
+</html>

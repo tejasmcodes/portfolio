@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A Python model-serving API and a foundation for exploring production inference infrastructure.">
+<meta name="theme-color" content="#faf9f6">
+<meta property="og:title" content="Inference Serving Platform — Tejas M.">
+<meta property="og:description" content="A Python model-serving API and a foundation for exploring production inference infrastructure.">
+<title>Inference Serving Platform — Tejas M.</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/site.js">
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="header">
+<a class="brand" href="../index.html" aria-label="Tejas M, home">tejas<span>.</span>
+</a>
+<nav class="nav" aria-label="Main navigation">
+<a href="../index.html#work">Work</a>
+<a href="../index.html#lab">Lab</a>
+<a href="../index.html#writing">Writing</a>
+<a href="../index.html#about">About</a>
+<a class="resume" href="../resume.html">Résumé ↗</a>
+</nav>
+</header>
+<main id="main">
+<article class="detail">
+<a class="back" href="../index.html#work">← Back to work</a>
+<div class="kicker">Project / 03 · In development</div>
+<h1>Inference Serving Platform</h1>
+<p class="lead">A Python model-serving API and a foundation for exploring production inference infrastructure.</p>
+<h2>Goal</h2>
+<p>Explore how a simple prediction endpoint can evolve into a reliable model-serving system, with clear service boundaries, configuration and measurable performance.</p>
+<h2>Current architecture</h2>
+<div class="diagram" role="img" aria-label="HTTP request → FastAPI → Prediction service → Model">
+<span class="node">HTTP request</span>
+<span class="connector" aria-hidden="true">→</span>
+<span class="node">FastAPI</span>
+<span class="connector" aria-hidden="true">→</span>
+<span class="node">Prediction service</span>
+<span class="connector" aria-hidden="true">→</span>
+<span class="node">Model</span>
+</div>
+<ul>
+<li>Versioned prediction endpoint and health endpoint.</li>
+<li>Model loaded once during application startup.</li>
+<li>Environment-based configuration and model-path resolution.</li>
+<li>Input validation and an initial synthetic-data regression model.</li>
+</ul>
+<div class="info">The current prototype serves a CPU-based demonstration model. GPU serving, batching and distributed inference are future work, not implemented capabilities.</div>
+<h2>Next steps</h2>
+<p>Improve structured logging, domain-rule separation and tests before introducing concurrency, worker pools, batching and performance measurement.</p>
+<div class="divider">
+</div>
+<a class="text-link" href="https://github.com/tejasmcodes/inference-server" target="_blank" rel="noopener noreferrer">View source on GitHub ↗</a>
+</article>
+</main>
+<footer class="footer">
+<span>© 2026 Tejas M.</span>
+<div>
+<a href="https://github.com/tejasmcodes" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<a href="https://linkedin.com/in/tejasmcodes" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<a href="mailto:tejasmcodes@gmail.com">Email ↗</a>
+</div>
+</footer>
+</div>
+</body>
+</html>
