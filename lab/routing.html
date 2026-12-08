@@ -1,1 +1,55 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A look at how different routing policies respond to unequal backend latency."><meta name="theme-color" content="#faf9f6"><meta property="og:title" content="Load-balancing experiments — Tejas M."><meta property="og:description" content="A look at how different routing policies respond to unequal backend latency."><title>Load-balancing experiments — Tejas M.</title><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/style.css"><script defer src="../assets/site.js"></script></head><body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="header"><a class="brand" href="../index.html" aria-label="Tejas M, home">tejas<span>.</span></a><nav class="nav" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#lab">Lab</a><a href="../index.html#writing">Writing</a><a href="../index.html#about">About</a><a class="resume" href="../resume.html">Résumé ↗</a></nav></header><main id="main"><article class="detail"><a class="back" href="../index.html#lab">← Back to lab</a><div class="kicker">Lab / 02 · Experiment</div><h1>Load-balancing experiments</h1><p class="lead">A look at how different routing policies respond to unequal backend latency.</p><h2>Setup</h2><p>Use three simulated backends and compare round robin, weighted round robin, least connections and an adaptive policy at a fixed request rate.</p><h2>Observation</h2><p>In the heterogeneous latency benchmark at 150 requests per second, Adaptive V1 reduced mean latency relative to round robin. However, p95 remained roughly similar.</p><h2>What to investigate next</h2><p>Vary concurrency and inspect whether routing decisions become unstable when telemetry is stale or noisy.</p><a class="text-link" href="../projects/load-balancer.html">Read the project case study ↗</a></article></main><footer class="footer"><span>© 2026 Tejas M.</span><div><a href="https://github.com/tejasmcodes" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/tejasmcodes" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:tejasmcodes@gmail.com">Email ↗</a></div></footer></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A look at how different routing policies respond to unequal backend latency.">
+<meta name="theme-color" content="#faf9f6">
+<meta property="og:title" content="Load-balancing experiments — Tejas M.">
+<meta property="og:description" content="A look at how different routing policies respond to unequal backend latency.">
+<title>Load-balancing experiments — Tejas M.</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/site.js">
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="header">
+<a class="brand" href="../index.html" aria-label="Tejas M, home">tejas<span>.</span>
+</a>
+<nav class="nav" aria-label="Main navigation">
+<a href="../index.html#work">Work</a>
+<a href="../index.html#lab">Lab</a>
+<a href="../index.html#writing">Writing</a>
+<a href="../index.html#about">About</a>
+<a class="resume" href="../resume.pdf" target="_blank" rel="noopener noreferrer">Résumé ↗</a>
+</nav>
+</header>
+<main id="main">
+<article class="detail">
+<a class="back" href="../index.html#lab">← Back to lab</a>
+<div class="kicker">Lab / 02 · Experiment</div>
+<h1>Load-balancing experiments</h1>
+<p class="lead">A look at how different routing policies respond to unequal backend latency.</p>
+<h2>Setup</h2>
+<p>Use three simulated backends and compare round robin, weighted round robin, least connections and an adaptive policy at a fixed request rate.</p>
+<h2>Observation</h2>
+<p>In the heterogeneous latency benchmark at 150 requests per second, Adaptive V1 reduced mean latency relative to round robin. However, p95 remained roughly similar.</p>
+<h2>What to investigate next</h2>
+<p>Vary concurrency and inspect whether routing decisions become unstable when telemetry is stale or noisy.</p>
+<a class="text-link" href="../projects/load-balancer.html">Read the project case study ↗</a>
+</article>
+</main>
+<footer class="footer">
+<span>© 2026 Tejas M.</span>
+<div>
+<a href="https://github.com/tejasmcodes" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<a href="https://linkedin.com/in/tejasmcodes" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<a href="mailto:tejasmcodes@gmail.com">Email ↗</a>
+</div>
+</footer>
+</div>
+</body>
+</html>
